@@ -117,3 +117,13 @@ A project focused on reducing food waste through a technology-driven food redist
 ⭐ Thanks for visiting my profile!
 
 </div>
+
+---
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+[![Sumanth's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sumanth-tn08&theme=github-compact&hide_border=true)](https://github.com/sumanth-tn08)
+
+</div>
